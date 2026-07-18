@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fsociety // Minimal Hub</title>
+    <style>
+        body {
+            background-color: #030303; /* Глубокий матовый черный */
+            color: #ffffff;
+            font-family: 'Consolas', 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+
+        /* Главный матовый контейнер */
+        .fsociety-container {
+            background-color: #0a0a0c;
+            border: 1px solid #1c1c1f;
+            border-radius: 12px;
+            padding: 35px 30px;
+            max-width: 450px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.9);
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+            text-align: center;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        /* Слоган и тег сверху */
+        .header-slogan {
+            font-size: 13px;
+            color: #ff0033; /* Тот самый мрачный красный */
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .tag-info {
+            font-size: 11px;
+            color: #44444a;
+            margin-bottom: 25px;
+        }
+
+        /* Круглая аватарка Эллиота */
+        .avatar-wrapper {
+            width: 130px;
+            height: 130px;
+            margin-bottom: 35px;
+        }
+
+        .elliot-avatar {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 1px solid #222226;
+            filter: grayscale(40%);
+        }
+
+        /* Контейнер для бегущей строки */
+        .marquee-box {
+            width: 100%;
+            overflow: hidden;
+            background: #060608;
+            border: 1px solid #121215;
+            padding: 12px;
+            border-radius: 4px;
+            box-sizing: border-box;
+            margin-bottom: 35px;
+        }
+
+        /* Сама бегущая цитата */
+        .marquee-text {
+            display: inline-block;
+            white-space: nowrap;
+            font-size: 14px;
+            color: #b5b5bd;
+            font-style: italic;
+            padding-left: 100%;
+            animation: scroll-left 22s linear infinite;
+        }
+
+        @keyframes scroll-left {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(-100%, 0); }
+        }
+
+        /* Строгая монохромная кнопка Telegram */
+        .btn-tg {
+            display: inline-block;
+            background: transparent; 
+            color: #88888f;
+            border: 1px solid #333336;
+            padding: 12px 32px;
+            font-size: 14px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.23s ease;
+            margin-bottom: 25px;
+        }
+
+        .btn-tg:hover {
+            background: #ffffff;
+            color: #000000;
+            border-color: #ffffff;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+        }
+
+        .btn-tg .prompt {
+            color: #44444a;
+            margin-right: 6px;
+            font-weight: bold;
+        }
+
+        .btn-tg:hover .prompt {
+            color: #000000;
+        }
+
+        /* Трудная пасхалка для IT-гениев в подвале сайта (HEX -> ASCII) */
+        .it-easter-egg {
+            font-size: 10px;
+            color: #1e1e24; /* Почти невидимый темно-серый цвет текста */
+            letter-spacing: 1px;
+            user-select: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="fsociety-container">
+        <!-- Твой новый слоган -->
+        <div class="header-slogan">hello friend. fuck society.</div>
+        <!-- Твой тег -->
+        <div class="tag-info">[ TAG: A.O ]</div>
+
+        <!-- Аватарка Эллиота -->
+        <div class="avatar-wrapper">
+            <img src="elliot.jpg" alt="Elliot" class="elliot-avatar">
+        </div>
+
+        <!-- Бегущая цитата -->
+        <div class="marquee-box">
+            <div class="marquee-text">
+                «Контроль — это иллюзия... Миром правят невидимые люди... Те, кто играет в Бога без разрешения... Я просто хотел спасти тебя...»
+            </div>
+        </div>
+
+        <!-- Кнопка Telegram -->
+        <div class="terminal-action">
+            <a href="https://t.me" target="_blank" class="btn-tg">
+                <span class="prompt">$</span> connect --telegram
+            </a>
+        </div>
+
+        <!-- Скрытый хэш-код (0x46534f43 = FSOC) -->
+        <div class="it-easter-egg" title="Только для тех, кто умеет читать HEX">
+            STATUS: ACTIVE // 0x46534f43
+        </div>
+    </div>
+
+</body>
+</html>
